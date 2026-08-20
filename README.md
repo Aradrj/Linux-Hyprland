@@ -6,8 +6,8 @@ A personal Wayland desktop environment built on **Hyprland**, with a fully synce
 
 | | |
 |---|---|
-| ![](screenshots/1.png) | ![](screenshots/2.png) |
-| ![](screenshots/3.png) | ![](screenshots/4.png) |
+| ![](screenshots/2026-08-21_01-25.png) | ![](screenshots/2026-08-21_01-24.png) |
+| ![](screenshots/2026-08-21_01-23.png) | ![](screenshots/2026-08-21_00-57.png) |
 
 <!-- Drop 4 screenshots into a `screenshots/` folder in the repo root, named 1.png, 2.png, 3.png, 4.png (or update the paths above to match whatever names you use). -->
 
