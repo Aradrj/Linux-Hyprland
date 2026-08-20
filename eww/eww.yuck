@@ -1,0 +1,31 @@
+(defvar vol 50)
+(defvar bright 50)
+
+(defwindow quicksliders
+  :monitor 0
+  :geometry (geometry
+    :x "0px"
+    :y "0px"
+    :width "400px"
+    :height "80px"
+    :anchor "top center")
+  :stacking "overlay"
+  :exclusive false
+  (quicksliders-widget))
+
+(defpoll volume_mute :interval "2s"
+  "wpctl get-volume @DEFAULT_AUDIO_SINK@ | grep -q MUTED && echo 'true' || echo 'false'")
+
+(defwidget quicksliders-widget []
+  (box :class "quicksliders" :orientation "v" :spacing 10 :space-evenly false
+    (box :orientation "h" :spacing 10
+      (button :class "mute-btn"
+              :onclick "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"
+              :tooltip "Toggle mute"
+        {volume_mute == "true" ? "󰖁" : "󰕾"})
+      (scale :min 0 :max 100 :value vol
+             :onchange "wpctl set-volume @DEFAULT_AUDIO_SINK@ {}%"))
+    (box :orientation "h" :spacing 10
+      (label :text "󰃞")
+      (scale :min 5 :max 100 :value bright
+             :onchange "brightnessctl set {}%"))))

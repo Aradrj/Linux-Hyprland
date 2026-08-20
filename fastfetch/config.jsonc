@@ -1,0 +1,30 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+
+  "logo": {
+    "type": "kitty",        // Logo type: auto, builtin, small, file, etc.
+    "source": "~/Jake_the_Dog_character.svg.png",      // Built-in logo name or file path
+    "width": 24,           // Width in characters
+    "height": 13,          // Height in characters
+    "padding": {
+        "top": 0,          // Top padding
+        "left": 0,         // Left padding
+        "right": 2         // Right padding
+    },
+  },
+
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "wm",
+    "font",
+    "terminal",
+    "cpu",
+    "memory",
+    "disk",
+    "localip",
+    "break",
+    "colors",
+  ]
+}

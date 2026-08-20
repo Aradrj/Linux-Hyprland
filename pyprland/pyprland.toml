@@ -1,0 +1,20 @@
+[pyprland]
+plugins = [
+  "scratchpads"
+]
+
+[scratchpads.music]
+animation = "fromBottom"
+command = "kitty --class music -e ncmpcpp"
+class = "music"
+size = "50% 30%"
+offset = "200%"
+lazy = true
+
+[scratchpads.taskbar]
+animation = "fromLeft"
+command = "kitty --class kitty-taskbar -e htop"
+class = "kitty-taskbar"
+size = "30% 80%"
+offset = "200%"
+

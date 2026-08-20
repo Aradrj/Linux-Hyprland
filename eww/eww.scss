@@ -1,0 +1,40 @@
+@import "/home/arad-rj/.cache/wal/colors.scss";
+
+.quicksliders {
+  background: $background;
+  border-radius: 1px;
+  padding: 12px 20px;
+  color: $foreground;
+  border: 2px solid $color8;
+
+  scale trough {
+    background: $color0;
+  }
+
+  scale highlight {
+    background: $color4;
+  }
+
+  scale slider {
+    background: $color6;
+  }
+}
+
+.mute-btn {
+  background: transparent;
+  border: none;
+  color: $color6;
+  font-size: 16px;
+  padding: 0 4px;
+  border-radius: 6px;
+  transition: all 0.2s;
+
+  &:hover {
+    background: $color0;
+    color: $foreground;
+  }
+
+  &:active {
+    background: $color1;
+  }
+}

@@ -1,0 +1,17 @@
+[config]
+show=drun
+prompt=Search
+width=500
+height=400
+columns=1
+allow_images=true
+image_size=24
+term=kitty
+insensitive=true
+print_command=true
+hide_scroll=true
+no_actions=true
+matching=contains
+dynamic_lnes-true
+cache_file=~/.cache/wofi-drun.cache
+
